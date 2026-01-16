@@ -1,0 +1,8 @@
+{
+  "name": "Solnx AI - Autonomous Intelligence Studio",
+  "description": "A high-performance landing page for Solnx AI, an advanced AI automation and agentic systems studio specializing in building, deploying, and scaling intelligent workflows.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
